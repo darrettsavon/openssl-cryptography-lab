@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650"><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#5de2d4"/></marker></defs><rect width="1200" height="650" fill="#0a1628"/>
+<text x="48" y="45" fill="#5de2d4" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start">OPENSSL  /  SECURITY+  /  HANDS-ON LAB</text>
+<text x="48" y="100" fill="#f1f6fb" font-family="DejaVu Sans, sans-serif" font-size="40" font-weight="700" text-anchor="start">Tampering detection</text>
+<text x="48" y="139" fill="#b4c9dc" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" text-anchor="start">A controlled edit demonstrates why size alone cannot establish integrity.</text>
+<rect x="48" y="203" width="510" height="209" rx="14" fill="#14263c" stroke="#334b65" stroke-width="2"/>
+<text x="70" y="242" fill="#9ce5b0" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="700" text-anchor="start">Original incident report</text>
+<text x="70" y="281" fill="#b4c9dc" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" text-anchor="start">IR-001  •  184 bytes</text>
+<text x="70" y="312" fill="#b4c9dc" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" text-anchor="start">Trusted SHA-256 baseline</text>
+<text x="70" y="343" fill="#b4c9dc" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" text-anchor="start">Original signature verifies</text>
+<rect x="642" y="203" width="510" height="209" rx="14" fill="#14263c" stroke="#334b65" stroke-width="2"/>
+<text x="664" y="242" fill="#ff9d9d" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="700" text-anchor="start">Modified working copy</text>
+<text x="664" y="281" fill="#b4c9dc" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" text-anchor="start">IR-002  •  184 bytes</text>
+<text x="664" y="312" fill="#b4c9dc" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" text-anchor="start">SHA-256 digest changes</text>
+<text x="664" y="343" fill="#b4c9dc" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" text-anchor="start">Original signature fails</text>
+<line x1="567" y1="302" x2="633" y2="302" stroke="#5de2d4" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="48" y="453" fill="#f1f6fb" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700" text-anchor="start">133 / 256 digest bits changed (52.0%)</text>
+<rect x="48" y="470" width="1104" height="32" rx="8" fill="#283e55" stroke="#334b65" stroke-width="2"/>
+<rect x="48" y="470" width="573.56" height="32" rx="8" fill="#5de2d4"/>
+<text x="48" y="535" fill="#b4c9dc" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" text-anchor="start">Calculated from the two SHA-256 digests in screenshot 16.</text>
+<text x="1152" y="535" fill="#f1f6fb" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="600" text-anchor="end">One character changed.</text>
+<line x1="48" y1="586" x2="1152" y2="586" stroke="#334b65" stroke-width="3"/>
+<text x="48" y="616" fill="#b4c9dc" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="600" text-anchor="start">DARRETT TIMMONS  •  CYBERSECURITY PORTFOLIO</text>
+<text x="1152" y="616" fill="#b4c9dc" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="600" text-anchor="end">CONTROLLED LAB SIMULATION</text>
+</svg>

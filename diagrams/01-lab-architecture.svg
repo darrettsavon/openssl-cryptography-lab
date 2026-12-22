@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650"><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#5de2d4"/></marker></defs><rect width="1200" height="650" fill="#0a1628"/>
+<text x="48" y="45" fill="#5de2d4" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start">OPENSSL  /  SECURITY+  /  HANDS-ON LAB</text>
+<text x="48" y="100" fill="#f1f6fb" font-family="DejaVu Sans, sans-serif" font-size="40" font-weight="700" text-anchor="start">Lab architecture</text>
+<text x="48" y="139" fill="#b4c9dc" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" text-anchor="start">Three logical roles simulated in one restricted Linux workspace.</text>
+<rect x="48" y="171" width="1104" height="389" rx="18" fill="#0a1628" stroke="#334b65" stroke-width="2"/>
+<text x="70" y="203" fill="#5de2d4" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="start">UBUNTU VIRTUAL MACHINE · OPENSSL 3.0.13</text>
+<rect x="72" y="230" width="318" height="210" rx="14" fill="#14263c" stroke="#334b65" stroke-width="2"/>
+<text x="94" y="269" fill="#5de2d4" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="700" text-anchor="start">Analyst</text>
+<text x="94" y="308" fill="#b4c9dc" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" text-anchor="start">2,048-bit key pair</text>
+<text x="94" y="339" fill="#b4c9dc" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" text-anchor="start">Signs incident evidence</text>
+<text x="94" y="370" fill="#b4c9dc" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" text-anchor="start">Creates certificate request</text>
+<rect x="810" y="230" width="318" height="210" rx="14" fill="#14263c" stroke="#334b65" stroke-width="2"/>
+<text x="832" y="269" fill="#5de2d4" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="700" text-anchor="start">Manager</text>
+<text x="832" y="308" fill="#b4c9dc" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" text-anchor="start">2,048-bit key pair</text>
+<text x="832" y="339" fill="#b4c9dc" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" text-anchor="start">Decrypts received evidence</text>
+<text x="832" y="370" fill="#b4c9dc" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" text-anchor="start">Verifies analyst signature</text>
+<rect x="450" y="350" width="300" height="190" rx="14" fill="#14263c" stroke="#334b65" stroke-width="2"/>
+<text x="472" y="389" fill="#ffca80" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="700" text-anchor="start">Local root authority</text>
+<text x="472" y="428" fill="#b4c9dc" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" text-anchor="start">4,096-bit encrypted key</text>
+<text x="472" y="459" fill="#b4c9dc" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" text-anchor="start">Issues signing certificate</text>
+<text x="472" y="490" fill="#b4c9dc" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" text-anchor="start">Publishes revocation list</text>
+<line x1="398" y1="270" x2="798" y2="270" stroke="#5de2d4" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="600" y="253" fill="#f1f6fb" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="600" text-anchor="middle">Encrypted report + signature</text>
+<line x1="390" y1="408" x2="440" y2="408" stroke="#5de2d4" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="750" y1="408" x2="798" y2="408" stroke="#5de2d4" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="600" y="317" fill="#ffca80" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="600" text-anchor="middle">Trust and certificate lifecycle</text>
+<line x1="48" y1="586" x2="1152" y2="586" stroke="#334b65" stroke-width="3"/>
+<text x="48" y="616" fill="#b4c9dc" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="600" text-anchor="start">DARRETT TIMMONS  •  CYBERSECURITY PORTFOLIO</text>
+<text x="1152" y="616" fill="#b4c9dc" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="600" text-anchor="end">CONTROLLED LAB SIMULATION</text>
+</svg>
